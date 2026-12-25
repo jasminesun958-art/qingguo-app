@@ -1,12 +1,12 @@
 {
-  "name": "轻果 · 代谢与热量",
-  "short_name": "轻果",
+  "name": "小猪日记 · 代谢与热量",
+  "short_name": "小猪日记",
   "description": "根据个人资料和每日运动估算代谢，记录三餐热量与营养",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#F5F8F4",
-  "theme_color": "#2FBF71",
+  "background_color": "#FFF6F9",
+  "theme_color": "#FF8FB1",
   "lang": "zh-CN",
   "icons": [
     { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* =========================================================
-   轻果 · 健康数据小后端
+   小猪日记 · 健康数据小后端
    - 零依赖，Node 18+ 直接跑：node server.js
    - 数据存在 server/data/db.json
    - 环境变量：
@@ -213,7 +213,7 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`轻果后端已启动: http://localhost:${PORT}`);
+  console.log(`小猪日记后端已启动: http://localhost:${PORT}`);
   console.log(`数据文件: ${DB_FILE}`);
   if (!INVITE_CODE) {
     console.log('提示: 未设置 INVITE_CODE，任何人都能领取令牌；公开部署时建议设置');

@@ -1,9 +1,9 @@
-/* 轻果 PWA Service Worker
+/* 小猪日记 PWA Service Worker
    - 页面和静态资源：缓存优先，后台更新
    - /api/* 请求：直接走网络，不缓存
    发布新版本时把 VERSION 改一下即可 */
-const VERSION = 'v1';
-const CACHE = 'qingguo-' + VERSION;
+const VERSION = 'v2';
+const CACHE = 'xiaozhu-' + VERSION;
 const SHELL = [
   './',
   './index.html',
